@@ -1,0 +1,7 @@
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+  {
+    "email": "admin@gmail.com",
+    "password": "Passer123"
+  }
